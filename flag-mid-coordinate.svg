@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1080" viewBox="0 0 1500 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Flag, midpoint, and two walkers after six manual ticks</title>
+  <desc id="desc">Final positions: left 1.1649, 23.0636; right 17.2485, 35.1263; midpoint 9.2067, 29.0950; rope 20.1045; flag gap 1.5084.</desc>
+  <style>
+    text { font-family: "DejaVu Sans", Arial, Helvetica, sans-serif; }
+    .grid { stroke: #e8ecf2; stroke-width: 1.2; }
+    .axis { stroke: #bcc4d0; stroke-width: 1.8; }
+    .tick { fill: #687280; font-size: 19px; }
+    .axis-name { fill: #4b5563; font-size: 22px; font-style: italic; }
+    .start { fill: none; stroke: #7a8496; stroke-width: 2.6; }
+    .rope { stroke: #8b5e34; stroke-width: 6; stroke-linecap: round; }
+    .person { fill: #111827; stroke: #ffffff; stroke-width: 3; }
+    .midpoint { fill: #2563eb; stroke: #ffffff; stroke-width: 3; }
+    .flag { stroke: #dc2626; stroke-width: 5.5; stroke-linecap: round; }
+    .distance {
+      font-size: 27px;
+      font-weight: 700;
+      paint-order: stroke fill;
+      stroke: #ffffff;
+      stroke-width: 7px;
+      stroke-linejoin: round;
+    }
+    .rope-label { fill: #6f441d; }
+    .gap-label { fill: #b91c1c; }
+  </style>
+
+  <rect width="1500" height="1080" fill="#ffffff"/>
+    <line x1="150" y1="980" x2="150" y2="44" class="grid"/>
+  <line x1="306" y1="980" x2="306" y2="44" class="grid"/>
+  <line x1="462" y1="980" x2="462" y2="44" class="grid"/>
+  <line x1="618" y1="980" x2="618" y2="44" class="grid"/>
+  <line x1="774" y1="980" x2="774" y2="44" class="grid"/>
+  <line x1="930" y1="980" x2="930" y2="44" class="grid"/>
+  <line x1="1086" y1="980" x2="1086" y2="44" class="grid"/>
+  <line x1="1242" y1="980" x2="1242" y2="44" class="grid"/>
+  <line x1="1398" y1="980" x2="1398" y2="44" class="grid"/>
+  <line x1="150" y1="980" x2="1398" y2="980" class="grid"/>
+  <line x1="150" y1="824" x2="1398" y2="824" class="grid"/>
+  <line x1="150" y1="668" x2="1398" y2="668" class="grid"/>
+  <line x1="150" y1="512" x2="1398" y2="512" class="grid"/>
+  <line x1="150" y1="356" x2="1398" y2="356" class="grid"/>
+  <line x1="150" y1="200" x2="1398" y2="200" class="grid"/>
+  <line x1="150" y1="44" x2="1398" y2="44" class="grid"/>
+
+  <line x1="150" y1="980" x2="150" y2="44" class="axis"/>
+  <line x1="150" y1="980" x2="1398" y2="980" class="axis"/>
+    <text x="150" y="1022" class="tick" text-anchor="middle">0</text>
+  <text x="306" y="1022" class="tick" text-anchor="middle">6</text>
+  <text x="462" y="1022" class="tick" text-anchor="middle">12</text>
+  <text x="618" y="1022" class="tick" text-anchor="middle">18</text>
+  <text x="774" y="1022" class="tick" text-anchor="middle">24</text>
+  <text x="930" y="1022" class="tick" text-anchor="middle">30</text>
+  <text x="1086" y="1022" class="tick" text-anchor="middle">36</text>
+  <text x="1242" y="1022" class="tick" text-anchor="middle">42</text>
+  <text x="1398" y="1022" class="tick" text-anchor="middle">48</text>
+  <text x="128" y="986" class="tick" text-anchor="end">0</text>
+  <text x="128" y="830" class="tick" text-anchor="end">6</text>
+  <text x="128" y="674" class="tick" text-anchor="end">12</text>
+  <text x="128" y="518" class="tick" text-anchor="end">18</text>
+  <text x="128" y="362" class="tick" text-anchor="end">24</text>
+  <text x="128" y="206" class="tick" text-anchor="end">30</text>
+  <text x="128" y="50" class="tick" text-anchor="end">36</text>
+
+  <text x="1432" y="1022" class="axis-name">x</text>
+  <text x="112" y="34" class="axis-name" text-anchor="middle">y</text>
+
+  <!-- Departure positions, retained as thin circles. -->
+  <circle cx="150" cy="980" r="14" class="start"/>
+  <circle cx="1398" cy="44" r="14" class="start"/>
+
+  <!-- Rope between the sixth-tick people. -->
+  <line x1="180.2871599999325" y1="380.3460177500507" x2="598.4613570000674" y2="66.71536999994953" class="rope"/>
+  <text x="434.97" y="293.33" class="distance rope-label" text-anchor="middle">20.1045</text>
+
+  <!-- Flag at (8, 30): an open hollow cross. -->
+  <g class="flag">
+    <line x1="344" y1="186" x2="372" y2="214"/>
+    <line x1="344" y1="214" x2="372" y2="186"/>
+  </g>
+
+  <!-- Sixth-tick people. -->
+  <circle cx="180.2871599999325" cy="380.3460177500507" r="16" class="person"/>
+  <circle cx="598.4613570000674" cy="66.71536999994953" r="16" class="person"/>
+
+  <!-- Combined midpoint, exactly on the rope. -->
+  <rect x="378.37" y="212.53" width="22" height="22" rx="2" class="midpoint"/>
+
+  <!-- Residual flag-to-midpoint seam. -->
+  <text x="412.09" y="156.57" class="distance gap-label" text-anchor="middle">1.5084</text>
+</svg>
